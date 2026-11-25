@@ -23,6 +23,16 @@ header {
   padding: 1%;
 }
 
+ ::-moz-selection { /* Code for Firefox */
+  color: #1b2218bb;
+  background: #00ff22;
+}
+
+::selection {
+  color: #1b2218bb;
+  background: #00ff22;
+}
+
 a {
   background-color: #1b2218bb;
   color: #ffe600;
