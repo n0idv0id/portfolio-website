@@ -76,6 +76,16 @@ ol {
   justify-content: center;
 }
 
+.bp {
+  list-style-type: disc;
+  list-style-position: inside;
+}
+
+li p {
+  display: inline;
+  margin: 0;
+}
+
 .link_icon {
   width: 1.2em;
   height: 1.2em;
