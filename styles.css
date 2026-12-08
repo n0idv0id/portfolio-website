@@ -23,12 +23,12 @@ header {
 
  ::-moz-selection { /* Code for Firefox */
   background-color: #55bbffaa;
-  color: #6000ae;
+  color: #20003b99;
 }
 
 ::selection {
   background-color: #00ccffaa;
-  color: #6000ae;
+  color: #20003b99;
 }
 
 img {

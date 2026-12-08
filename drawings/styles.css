@@ -11,7 +11,7 @@ body {
   padding: 2%;
   text-align: center;
   font-family: American Typewriter, serif;
-  color: #ff6200;
+  color: #55bbff;
 }
 
 header {
@@ -19,19 +19,21 @@ header {
   border-radius: 25pt;
   margin: 1%;
   padding: 1%;
+  color: #55bbff;
 }
 
  ::-moz-selection { /* Code for Firefox */
   background-color: #55bbffaa;
-  color: #6000ae;
+  color: #20003b99;
 }
 
 ::selection {
   background-color: #00ccffaa;
-  color: #6000ae;
+  color: #20003b99;
 }
 
 img {
+  border: 30pt double #ff6200;
   border-radius: 15px;
   max-width: 450pt;
   max-height: 600pt;
@@ -153,13 +155,17 @@ h1 {
 }
 
 h2 {
-  font-size: 20px;
-  margin: 5px;
+  background-color: #20003b99;
+  border-radius: 25pt;
+  margin: 1%;
+  padding: 1%;
+  font-size: 35px;
+  margin: 10px;
 }
 
 h3 {
-  font-size: 17px;
-  margin: 2px;
+  font-size: 20px;
+  margin: 5px;
 }
 
 p {
