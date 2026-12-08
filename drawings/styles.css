@@ -22,7 +22,7 @@ header {
   color: #55bbff;
 }
 
- ::-moz-selection { /* Code for Firefox */
+::-moz-selection { /* Code for Firefox */
   background-color: #55bbffaa;
   color: #20003b99;
 }
@@ -33,7 +33,7 @@ header {
 }
 
 img {
-  border: 30pt double #ff6200;
+  border: 20pt double #ff440099;
   border-radius: 15px;
   max-width: 450pt;
   max-height: 600pt;
@@ -48,7 +48,7 @@ img {
 }
 
 a {
-  color: #dd55ff;
+  color: #ff6200;
   text-decoration: none;
 }
 

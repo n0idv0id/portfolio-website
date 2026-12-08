@@ -11,7 +11,7 @@ body {
   padding: 2%;
   text-align: center;
   font-family: American Typewriter, serif;
-  color: #ff6200;
+  color: #00ccff;
 }
 
 header {
@@ -38,7 +38,7 @@ img {
 }
 
 a {
-  color: #dd55ff;
+  color: #ff6200;
   text-decoration: none;
 }
 
