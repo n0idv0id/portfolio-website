@@ -22,7 +22,7 @@ header {
 }
 
  ::-moz-selection { /* Code for Firefox */
-  background-color: #00ccffaa;
+  background-color: #55bbffaa;
   color: #6000ae;
 }
 
@@ -38,7 +38,7 @@ img {
 }
 
 a {
-  color: #b338ff;
+  color: #dd55ff;
   text-decoration: none;
 }
 
