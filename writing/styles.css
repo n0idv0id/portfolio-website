@@ -120,6 +120,23 @@ ul li a:hover {
   align-items: center;
 }
 
+.file {
+  background-color: #00133b99;
+  border: 1pt solid #00ccff;
+  margin: 1%;
+  padding: 1%;
+  text-align: left;
+}
+
+.note {
+  color: #5dd1ff;
+  background-color: #00ccff20;
+  border-radius: 25pt;
+  margin: 1%;
+  padding: 1%;
+  text-align: center;
+}
+
 footer  {
   background-color: #20003b99;
   border-radius: 20pt;
