@@ -175,13 +175,41 @@ p {
 
 /*For Smaller Screens*/
 
-@media screen and (max-width: 800px) {
+@media screen and (max-width: 1500px) {
+
+img {
+  max-width: 300pt;
+}
+
+}
+
+@media screen and (max-width: 950px) {
 .box {
   flex-direction: column;
 }
 
 footer {
   flex-direction: column;
+}
+
+img {
+  max-height: 590pt;
+}
+
+}
+
+@media screen and (max-width: 650px) {
+.box {
+  flex-direction: column;
+}
+
+footer {
+  flex-direction: column;
+}
+
+img {
+  max-height: 590pt;
+  max-width: 365pt;
 }
 
 }
