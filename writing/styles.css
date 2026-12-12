@@ -114,6 +114,7 @@ ul li a:hover {
 }
 
 .file {
+  color: #00ccff;
   background-color: #00133b99;
   border: 1pt solid #00ccff;
   margin: 1%;
@@ -122,7 +123,7 @@ ul li a:hover {
 }
 
 .note {
-  color: #5dd1ff;
+  color: #00ccff;
   background-color: #00ccff20;
   border-radius: 25pt;
   margin: 1%;
