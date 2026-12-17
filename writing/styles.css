@@ -34,12 +34,12 @@ header {
 
 ::-moz-selection { /* Code for Firefox */
   background-color: #000000;
-  color: #ffcc00;
+  color: #ffffff;
 }
 
 ::selection {
   background-color: #000000;
-  color: #ffcc00;
+  color: #ffffff;
 }
 
 a {
