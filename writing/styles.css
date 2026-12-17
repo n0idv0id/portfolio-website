@@ -32,7 +32,7 @@ header {
   width: 100%;
 }
 
- ::-moz-selection { /* Code for Firefox */
+::-moz-selection { /* Code for Firefox */
   background-color: #000000;
   color: #ffcc00;
 }
@@ -43,7 +43,7 @@ header {
 }
 
 a {
-  color: #77ff00;
+  color: #ff1e00;
   text-decoration: none;
 }
 
@@ -59,11 +59,11 @@ a:hover {
 }
 
 ul {
-  background-color: transparent;
+  background-color: #00000077;
   border-radius: 25pt;
   list-style-type: none;
   margin: 1%;
-  padding: 0%;
+  padding: 0.5%;
   width: fit-content;
   margin-inline: auto;
   display: flex;
@@ -73,7 +73,6 @@ ul {
 
 ul li a {
   display: block;
-  background-color: transparent;
   color: #ffcc00;
   text-align: center;
   padding: 7px 8px;
@@ -98,6 +97,7 @@ ul li a:hover {
   background-image: url(../images/trees3.jpg);
   border-radius: 25pt;
   width: 100%;
+  padding: 0%;
 }
 
 ol {
@@ -170,7 +170,7 @@ li p {
 }
 
 footer  {
-  background-image: url(../images/trees3.jpg);
+  background-color: #00000077;
   border-radius: 20pt;
   margin: 1%;
   padding: 1%;
@@ -195,6 +195,10 @@ footer a:hover {
   padding: 1px 1px;
   margin-top: 0.1vh;
   margin-bottom: 0.1vh;
+}
+
+.mainpage {
+  background-image: url(../images/trees3.jpg);
 }
 
 h1 {
