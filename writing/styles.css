@@ -3,6 +3,7 @@
 }
 
 body {
+  background-image: url(../images/trees1.jpg);
   background-color: #000000;
   width: 90%;
   margin: 2% auto;
@@ -139,7 +140,7 @@ li p {
 }
 
 footer  {
-  background-color: #20003b99;
+  background-color: transparent;
   border-radius: 20pt;
   margin: 1%;
   padding: 1%;
