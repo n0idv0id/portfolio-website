@@ -65,7 +65,7 @@ ul {
 ul li a {
   display: block;
   background-color: transparent;
-  color: #ff00bb;
+  color: #ff40cc;
   text-align: center;
   padding: 7px 8px;
   text-decoration: none;
@@ -134,7 +134,7 @@ footer  {
 }
 
 footer a {
-  color: #ff00bb;
+  color: #ff40cc;
 }
 
 footer a:hover {
