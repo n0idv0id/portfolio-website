@@ -3,7 +3,7 @@
 }
 
 body {
-  background-image: url(../images/trees1.jpg);
+  background-image: url(../images/trees2.jpg);
   background-color: #000000;
   width: 90%;
   margin: 2% auto;
@@ -37,12 +37,15 @@ header {
 }
 
 a {
-  color: #ff6200;
+  color: #1f9000;
   text-decoration: none;
 }
 
 a:hover {
-  color: #ffffff;
+  background-color: #000000;
+  border-radius: 25pt;
+  color: #ffcc00;
+  padding: 1px 7px;
 }
 
 .footer_link {
@@ -50,11 +53,13 @@ a:hover {
 }
 
 ul {
-  background-color: transparent;
+  background-color: #00000077;
   border-radius: 25pt;
   list-style-type: none;
   margin: 1%;
   padding: 1%;
+  width: fit-content;
+  margin-inline: auto;
   display: flex;
   justify-content: center;
   flex-wrap: wrap;
@@ -140,7 +145,7 @@ li p {
 }
 
 footer  {
-  background-color: transparent;
+  background-color: #00000099;
   border-radius: 20pt;
   margin: 1%;
   padding: 1%;
